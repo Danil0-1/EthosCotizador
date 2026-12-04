@@ -36,3 +36,7 @@ Costos directos: $20.281.000. Cotización: $26.219.276,80. Gasto real: $21.412.0
 ## Alcance
 
 Prototipo local de una actividad. Los cambios de interfaz no se guardan en disco; los valores iniciales se editan en los módulos de datos. El control usa el presupuesto activo. Se asume un metro de barra por metro perforado y la misma tarifa de desgaste de broca para los diámetros, pues el caso solo proporciona precio de broca de 4 pulgadas. Si no hay presupuesto y existe gasto, se muestra desviación no aplicable y estado rojo. Los cálculos usan números de Python y se muestran con dos decimales.
+
+## Publicación gratuita en GitHub Pages
+
+Subir los archivos de esta carpeta a un repositorio público. En Settings > Pages elegir Deploy from a branch, main y / (root). La versión estática usa index.html, estilos.css, calculos.js y web.js. Python permanece disponible para ejecución local. Los datos web se guardan en localStorage, no se comparten entre usuarios. El cambio de diámetro modifica el consumo; el catálogo solo incluye una broca de referencia.
